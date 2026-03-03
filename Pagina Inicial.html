@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação Samuel</title>
+    <link href="Estilos/PInicial-landscape.css" rel="stylesheet">
+</head>
+
+<body id="body">
+    <div id="overlay" >   
+    </div>
+
+    <header>
+        <div class="nomehdr">
+            <button class="circle" aria-hidden="true" tabindex="0"></button>
+            <h3 class="h3hdr">Samuel Silva dos Anjos<br><small>Estudante de Full Stack.</small></h3>
+        </div>
+
+        <div id="navs-dropd" class="Paginashdr">
+            <nav class="Paginashdr" aria-label="Navegação principal do site">
+                <a href="Pessoal.html" class="a1hdr">Pessoal</a>
+                <button class="a2hdr">Portfolios</button>
+                <a href="Contatos.html" class="a3hdr">Contatos</a>
+            </nav>
+                <nav id="foliosdropd">
+                    <ul id="dropdown">
+                        <a href="foliodesign.html">Designs<br>gráficos</a>
+                        <a href="foliowebsites.html">Websites</a>
+                    </ul>
+                </nav>
+        </div>
+    </header>
+
+    <main>
+        <img src="Sionn.jpg" class="Sion"
+        alt="Fotografia de Sam Anjos em cenário urbano."
+        tabindex="0"
+        title="Sam Anjos"
+        width="200px"
+        height="200px">
+        <div class="navarticle">
+            <nav class="Paginas" aria-label="Atalhos da página inicial">
+                <a id="a1" href="Pessoal.html">Pessoal</a>
+                <button id="a2" aria-label="Abrir janela com menu de portfolios" >Portfolios</button>
+                <a id="a3" href="Contatos.html">Contatos</a>
+            </nav>
+
+            <article class="apresentacao">
+                <h1 class="nome">Samuel Silva dos Anjos</h1>
+                <h3 class="aboutme">Um pouco sobre mim</h3>
+                <p class="taboutme">
+                    Profissional versátil com experiência em design gráfico, tarefas administrativas, gestão de sistema ERP
+                    e CRM. Apaixonado por tecnologia e otimização de processos, estou me especializando em desenvolvimento
+                    web (HTML, CSS, JavaScript) para criar sites modernos e funcionais. Busco sempre soluções inovadoras que
+                    agreguem valor e transformem ideias em realidade.<br>Vamos juntos transformar seus projetos?
+                </p>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <hr>
+        <ul>
+            <li><span class="femail">Email:<br></span>Sy.Dev_0@Hotmail.Com</li>
+            <li><span class="fgithub">Github:<br></span><a target="_blank"
+            href="https://github.com/S-Zion/">https://github.com/S-Zion/</a></li>
+            <li>Site criado por<br> <span class="fname">Sam Anjos</span>.</li>
+        </ul>
+    </footer>
+</body>
+    <section role="dialog" tabindex="-1" id="winmodal">
+            <button id="fecharmodal" aria-label="Fechar tela dos portfolios">🗙</button>
+            <nav id="navportfolios">
+                <button id="websites">Websites</button>
+                <button id="designs" >Designs gráficos</button>
+            </nav>
+    </section>
+</html>
+
+<script>
+    const winmodal = document.getElementById('winmodal')
+    const overlay = document.getElementById('overlay')
+    const folioshdr = document.querySelector('.a2hdr')
+    const dropd = document.querySelector('#foliosdropd')
+
+    document.getElementById('a2').addEventListener('click', function(){
+        winmodal.classList.add('is-open')
+        winmodal.focus()
+        overlay.classList.add('modal-open')
+        document.querySelector('header').inert = true
+        document.querySelector('main').inert = true
+        document.querySelector('footer').inert = true
+    })
+    
+    document.getElementById('fecharmodal').addEventListener('click', function(){
+        winmodal.classList.remove('is-open')
+        overlay.classList.remove('modal-open')
+        document.querySelector('header').inert = false
+        document.querySelector('main').inert = false
+        document.querySelector('footer').inert = false
+    })
+    winmodal.addEventListener('keydown', (e) => {
+        if (e.key === "Escape") {
+            winmodal.classList.remove('is-open');
+            overlay.classList.remove('modal-open')
+            document.querySelector('header').inert = false
+            document.querySelector('main').inert = false
+            document.querySelector('footer').inert = false
+        }
+    })
+    document.getElementById('overlay').addEventListener('click', function(){
+        winmodal.classList.remove('is-open')
+        overlay.classList.remove('modal-open')
+                document.querySelector('header').inert = false
+        document.querySelector('main').inert = false
+        document.querySelector('footer').inert = false
+        })
+
+    document.querySelector('#designs').addEventListener('click', function(){
+        window.location.href = 'foliodesign.html';
+    })
+
+    folioshdr.addEventListener('click', function(event){
+        document.getElementById('foliosdropd').classList.toggle('is-active')
+        document.getElementById('dropdown').classList.toggle('is-active');
+        event.stopPropagation()
+    })
+</script>

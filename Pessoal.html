@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pessoal</title>
+    <link href="./Estilos/PPessoal.css" rel="stylesheet">
+</head>
+
+<body>
+     <header>
+        <nav class="Paginashdr" aria-label="Navegação principal do site">
+            <a href="Pagina Inicial.html" class="home">Home</a>
+            <a href="Pessoal.html" class="a1hdr">Pessoal</a>
+            <button class="a2hdr">Portfolios</button>
+            <a href="Contatos.html" class="a3hdr">Contatos</a>
+        </nav>
+
+        <nav id="foliosdropd">
+            <ul id="dropdown">
+                <a href="foliodesign.html">Designs<br>gráficos</a>
+                <a href="foliowebsites.html">Websites</a>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main class="main">
+        <div class="pessoal">
+            <article class="pessoalp">
+                <h1 class="h1pessoal">Pessoal</h1>
+            Profissional da área administrativa, em transição para a área da tecnologia. Estou me aprofundando em desenvolvimento web com foco em HTML, CSS e JavaScript.<br>
+            O que me fascina na tecnologia é que ela traz praticidade nos processos empresariais de maneira que facilita tudo para: <span class="fatores">a própria empresa</span>, para os <span class="fatores">colaboradores</span> e para os <span class="fatores">clientes</span>, de maneira a beneficiar a todos.<br>
+            Sou criativo, gosto de desafios e tenho o foco em resolver problemas de maneira prática e objetiva.</article>
+        </div>
+        
+        <div class="habilidades">
+            <h3 class="h3habilidades">Minhas Habilidades</h3>
+            <ul class="ulhabilidades">
+            <li class="li"><span class="hab">Desenvolvimento Web:</span> HTML, CSS, JavaScript (em constante evolução);</li>
+
+            <li class="li"><span class="hab">Design Gráfico:</span> Criação de artes para redes sociais, anúncios, banners e displays usando ferramentas como Canva, Gimp e outros;</li>
+
+            <li class="li"><span class="hab">Marketing Digital:</span>Gestão de plataformas de CRM, campanhas publicitárias;</li>
+
+            <li class="li"><span class="hab">Gestão de Sistemas ERP:</span> Plataforma Brajan Sistemas;</li>
+
+            <li class="li"><span class="hab">Administração Geral:</span> Otimização e documentação de processos operacionais, suporte a equipes, tarefas em plataforma contábil SCI Solutta; Excel; etc</li>
+
+            <li class="li"><span class="hab">Atendimento ao Cliente:</span> Habilidade em comunicação com empatia e foco na satisfação do cliente;</li>
+
+            <li><h4 class="hab" id="english" style=font-weight:bold>Inglês Intermediário:</h4><ul class="english"><li>Reading - I I I I</li><li>Writing - I I I</li><li>Talking - I I</li><li>Listening - I I</li></ul>
+            </ul>
+        </div>
+        
+        <div class="objetivo">
+            <h3 class="h3objetivo">Objetivo</h3>
+            <p class="objetivop">Atualmente, meu foco está em aprimorar minhas habilidades em desenvolvimento web, criando soluções digitais para empresas e projetos que buscam inovação e praticidade. Estou pronto para colocar minha experiência e aprendizado a serviço de novos desafios.</p>
+        </div>
+    </main>
+
+     <footer>
+        <hr>
+        <ul>
+            <li><span class="femail">Email:<br></span>Sy.Dev_0@Hotmail.Com</li>
+            <li><span class="fgithub">Github:<br></span><a href="https://github.com/S-Zion/">https://github.com/S-Zion/</a></li>
+            <li>Site criado por<br> <span class="fname">Sam Anjos</span>.</li>
+        </ul>
+    </footer>
+</body>
+
+<script>
+    const folioshdr = document.querySelector('.a2hdr')
+    folioshdr.addEventListener('click', function(){
+        document.getElementById('foliosdropd').classList.toggle('is-active')
+        document.getElementById('dropdown').classList.toggle('is-active');
+    })
+</script>
+</html>
