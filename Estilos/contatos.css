@@ -41,8 +41,7 @@ header{
     justify-content:space-between;
     align-items:center;
     gap:10px;
-    margin:10px 10px 0px 10px;
-    position:relative;
+    margin:10px 10px 10px 10px;
 
 }
 
@@ -52,6 +51,7 @@ header{
     align-items:center;
     gap:5px;
     margin:auto;
+    position:relative;
 }
 
 a{
@@ -94,11 +94,9 @@ a:hover, a:focus-visible{
 }
 
 #foliosdropd.is-active{
-    display:flex;
-    flex-flow:column;
-    grid-column-start: 3;
-    height:80px;
-    padding-top:30px;
+    display:grid;
+    grid-column-start: 3; 
+    margin-top:50px;
     position:absolute;
 }
 
@@ -120,6 +118,7 @@ main{
     flex-direction:column;
     align-items:center;
     justify-content:center;
+    gap:30px;
     margin:auto;
     margin:50px 0px 50px 0px;
     height:100%;
@@ -130,36 +129,48 @@ ul{
     list-style-type:none;
 }
 
-#seunome{ display:none;}
-
-form{
-    display:none;
-}
-
-#formszy.is-open, #formsy.is-open{
+#ulemails{
     display:flex;
     flex-flow:column;
-    gap:10px;
+    gap:5px;
 }
 
-textarea{
-    resize:vertical;
+#sybutton, #szybutton{
+    font-size:20px;
+    background-color:#ffffff00;
+    border: 0px;
+    color:var(--cor0);
+}
+#sybutton:hover, #sybutton:focus-visible,
+#szybutton:hover, #szybutton:focus-visible,
+#linkwhats:hover, #linkwhats:focus-visible{
+    cursor:pointer;
+    color:var(--cor1);
+    transition:.7s;
 }
 
-#nome, #mensagem, #enviar{
-    border-radius:4px;
-    padding:4px;
-}
-#nome{
-    height:30px;
-}
-
-#mensagem{
+#emailcopy{
+    opacity:0;
+    visibility:hidden;
+    transition: opacity 2s ease;
+    
 
 }
 
-#enviar{
-    height:25px;
+#emailcopy.copiado{
+    display:flex;
+    margin:auto;
+    margin-bottom:-7px;
+    width:130px;    
+    border:1px solid green;
+    background-color:#107210;
+    padding:5px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1rem;
+    border-radius:10px;
+    opacity:1;
+    transition: opacity 2s ease;
+    visibility:visible;
 }
 
 footer{
@@ -197,7 +208,26 @@ li>a:focus-visible{
 }
 
 @media screen and (max-width:750px){
-        footer{
+        
+
+    
+    #contatos{
+        display:flex;
+        flex-flow:column;
+        align-items:left;
+        gap:0px;
+    }
+
+    #ulemails{
+        display:flex;
+        gap:0px;
+    }
+
+    #ulemails>li{
+        margin-bottom:-0px;
+    }
+
+    footer{
         flex-flow:column;
         align-items: center;
         justify-content:center;

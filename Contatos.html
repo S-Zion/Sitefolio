@@ -13,6 +13,11 @@
 </head>
 
 <body>
+    <div id="overlay">
+    </div>
+
+    
+    
     <header>
         <nav class="Paginashdr" aria-label="Navegação principal do site">
             <a href="Pagina Inicial.html" class="home">Home</a>
@@ -32,23 +37,18 @@
 
 
     <h2>Entre em contato comigo!</h2>
-        <ul><span>E-mails:</span>
-                <li>✉️ <button href="mailto:sy.dev_0@hotmail.com">Sy.Dev_0@Hotmail.Com</button></li>
-                <li><button href="mailto:szy.dev.0@gmail.com">✉️ Szy.Dev.0@GMail.Com</button></li>
-                <span>WhatsApp:</span>
-            <li><a target="_blank" href="https://api.whatsapp.com/send?phone=5527992841526">📞 (27)99284-1526</a></li>
+        <ul id="contatos">
+            <ul id="ulwhats">
+                <h4 id="h4whats">WhatsApp:</h4>
+                <li id="liwhats"><a id="linkwhats" target="_blank" href="https://api.whatsapp.com/send?phone=5527992841526">📞 (27)99284-1526</a></li>
+            </ul>
+            <ul id="ulemails">
+                <h4 id="h4email">E-mails:</h4>
+                <li id="syli">✉️ <button id="sybutton">sy.dev_0@hotmail.com</button></li>
+                <li id="szyli">✉️ <button id="szybutton">szy.dev.0@gmail.com</button></li>
+            </ul>
+            <span id="emailcopy">Email copiado!</span>
         </ul>
-        
-        
-        
-        <form id="formszy" action="mailto:szy.dev.0@gmail.com" method="post" enctype="text/plain" target="_blank">
-            <label for="nome" id="seunome">Seu nome:</label>
-            <input type="text" id="nome" name="nome" placeholder="Seu nome">
-            <textarea name="mensagem" id="mensagem" rows="5" cols="50" placeholder="Digite sua mensagem"></textarea>
-            <input id="enviar" type="submit" value="Enviar">
-        </form>
-
-    </form>
     </main>
 
     <footer>
@@ -60,5 +60,39 @@
         </ul>
     </footer>
 </body>
+<script>
+    const folioshdr = document.querySelector('.a2hdr')
+    const foliosdropd = document.querySelector('#foliosdropd')
+    const dropdown = document.querySelector('#dropdown')
+    const emailcopy = document.querySelector('#emailcopy')
+
+    folioshdr.addEventListener('click', function(){
+        foliosdropd.classList.toggle('is-active')
+        dropdown.classList.toggle('is-active')
+    })
+
+    document.getElementById('sybutton').addEventListener('click', function(){
+        navigator.clipboard.writeText('sy.dev_0@hotmail.com')
+    })
+
+    document.getElementById('sybutton').addEventListener('click', () =>{
+        emailcopy.classList.add('copiado')
+
+        setTimeout(()=>{
+            emailcopy.classList.remove('copiado')}
+            ,2000)
+        })
+
+
+    document.getElementById('szybutton').addEventListener('click', ()=>{
+        navigator.clipboard.writeText('szy.dev.0@gmail.com')
+        emailcopy.classList.add('copiado')
+
+        setTimeout(()=>{
+            emailcopy.classList.remove('copiado')}
+        ,2000)
+    })
+
+</script>
 
 </html>
