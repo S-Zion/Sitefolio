@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="Estilos/foliowebsites.css" rel="stylesheet">
+    <title>Websites</title>
+</head>
+<body>
+    <header>
+        <nav class="Paginashdr" aria-label="Navegação principal do site">
+            <a href="Pagina Inicial.html" class="a1hdr">Home</a>
+            <a href="Pessoal.html" class="a2hdr">Pessoal</a>
+            <button class="a3hdr">Portfolios</button>
+            <a href="Contatos.html" class="a4hdr">Contatos</a>
+
+            <nav id="foliosdropd">
+                <ul id="dropdown">
+                    <a href="foliodesign.html">Designs<br>gráficos</a>
+                    <a href="foliowebsites.html">Websites</a>
+                </ul>
+            </nav>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Loading . . .</h1>
+    </main>
+
+    <footer>
+        <hr>
+        <ol>
+            <li><span class="femail">Email:<br></span>Sy.Dev_0@Hotmail.Com</li>
+            <li><span class="fgithub">Github:<br></span><a target="_blank"
+            href="https://github.com/S-Zion/">https://github.com/S-Zion/</a></li>
+            <li>Site criado por<br> <span class="fname">Sam Anjos</span>.</li>
+        </ol>
+    </footer>
+</body>
+<script>
+    const folioshdr = document.querySelector('.a3hdr')
+    const foliosdropd = document.querySelector('#foliosdropd')
+    const dropdown = document.querySelector('#dropdown')
+
+    folioshdr.addEventListener('click', function(){
+        document.getElementById('foliosdropd').classList.toggle('is-active')
+        document.getElementById('dropdown').classList.toggle('is-active');
+    })
+
+    folioshdr.addEventListener('mouseenter', ()=>{
+        foliosdropd.classList.add('is-active')
+        dropdown.classList.add('is-active')
+    })
+
+    folioshdr.addEventListener('mouseleave', ()=>{
+        foliosdropd.classList.remove('is-active')
+        dropdown.classList.remove('is-active')
+    })
+
+    foliosdropd.addEventListener('mouseenter', ()=>{
+        foliosdropd.classList.add('is-active')
+        dropdown.classList.add('is-active')
+    })    
+    dropdown.addEventListener('mouseenter', ()=>{
+        foliosdropd.classList.add('is-active')
+        dropdown.classList.add('is-active')
+    })
+
+    foliosdropd.addEventListener('mouseleave', ()=>{
+        foliosdropd.classList.remove('is-active')
+        dropdown.classList.remove('is-active')
+    })
+    dropdown.addEventListener('mouseleave', ()=>{
+        foliosdropd.classList.remove('is-active')
+        dropdown.classList.remove('is-active')
+    })
+</script>
+</html>

@@ -33,7 +33,6 @@ header{
     align-items:center;
     gap:10px;
     margin:10px 10px 0px 10px;
-    position:relative;
 }
 
 .h3hdr{display:none;}
@@ -44,6 +43,7 @@ header{
     align-items:center;
     gap:5px;
     margin:auto;
+    position:relative;
 }
 
 a{
@@ -64,14 +64,14 @@ a:focus-visible{
 }*/
 
 
-.a2hdr{
+.a3hdr{
     background-color:#ffffff00;
     border:0px solid;
     color:#ffffff;
     font-size: clamp(1rem, 1rem + .27vw, 2rem);    
 }
 
-.a2hdr:hover, .a2hdr:focus-visible{
+.a3hdr:hover, .a3hdr:focus-visible{
     color:var(--cor1);
     transition-duration: .3s;
     cursor:pointer;
@@ -84,9 +84,10 @@ a:focus-visible{
     content:'|';
 }*/
 
-.home::after, .a1hdr::after, .a2hdr::after{
+.a1hdr::after, .a2hdr::after, .a3hdr::after{
     content:'|';
     padding-left:clamp(4px, 1vw, 20px);
+    color:var(--cor0);
 }
 
 #foliosdropd, #dropdown{
@@ -98,17 +99,15 @@ a:focus-visible{
     display:flex;
     flex-flow:column;
     grid-column-start: 3;
-    height:80px;
-    padding-top:30px;
     position:absolute;
+    width:100%;
+    top:26.5px;
 }
 
  #dropdown.is-active{
     display:flex;
     flex-flow:column;
     gap:10px;
-    height:70px;
-    position:absolute;
 }
 
 #dropdown>a{

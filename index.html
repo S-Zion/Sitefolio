@@ -5,11 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Apresentação Samuel</title>
-    <link href="Estilos/PInicial-landscape.css" rel="stylesheet">
+    <link href="Estilos/index.css" rel="stylesheet">
 </head>
 
 <body id="body">
-    <div id="overlay" >   
+    <div id="overlay" >
     </div>
 
     <header>
@@ -18,19 +18,19 @@
             <h3 class="h3hdr">Samuel Silva dos Anjos<br><small>Estudante de Full Stack.</small></h3>
         </div>
 
-        <div id="navs-dropd" class="Paginashdr">
             <nav class="Paginashdr" aria-label="Navegação principal do site">
                 <a href="Pessoal.html" class="a1hdr">Pessoal</a>
                 <button class="a2hdr">Portfolios</button>
                 <a href="Contatos.html" class="a3hdr">Contatos</a>
-            </nav>
+
                 <nav id="foliosdropd">
                     <ul id="dropdown">
                         <a href="foliodesign.html">Designs<br>gráficos</a>
                         <a href="foliowebsites.html">Websites</a>
                     </ul>
                 </nav>
-        </div>
+            </nav>
+
     </header>
 
     <main>
@@ -121,6 +121,10 @@
         window.location.href = 'foliodesign.html';
     })
 
+    document.querySelector('#websites').addEventListener('click', ()=>{
+        window.location.href = 'foliowebsites.html'
+    })
+
     folioshdr.addEventListener('click', function(event){
         document.getElementById('foliosdropd').classList.toggle('is-active')
         document.getElementById('dropdown').classList.toggle('is-active');
@@ -132,9 +136,9 @@
         document.getElementById('dropdown').classList.add('is-active')
     })
 
-    dropd.addEventListener('mouseenter', ()=>{
-        dropd.classList.add('is-active')
-        document.querySelector('#dropdown').classList.add('is-active')
+    folioshdr.addEventListener('mouseleave', ()=>{
+        document.getElementById('foliosdropd').classList.remove('is-active')
+        document.getElementById('dropdown').classList.remove('is-active')
     })
 
     dropd.addEventListener('mouseenter', ()=>{
@@ -145,11 +149,6 @@
     dropd.addEventListener('mouseleave', ()=>{
         dropd.classList.remove('is-active')
         document.querySelector('#dropdown').classList.remove('is-active')
-    })
-
-    folioshdr.addEventListener('mouseleave', ()=>{
-        document.getElementById('foliosdropd').classList.remove('is-active')
-        document.getElementById('dropdown').classList.remove('is-active')
     })
     </script>
 </html>

@@ -62,7 +62,7 @@
 </body>
 <script>
     const folioshdr = document.querySelector('.a2hdr')
-    const foliosdropd = document.querySelector('#foliosdropd')
+    const dropd = document.querySelector('#foliosdropd')
     const dropdown = document.querySelector('#dropdown')
     const emailcopy = document.querySelector('#emailcopy')
 
@@ -70,6 +70,26 @@
         foliosdropd.classList.toggle('is-active')
         dropdown.classList.toggle('is-active')
     })
+        folioshdr.addEventListener('mouseenter', ()=>{
+        document.getElementById('foliosdropd').classList.add('is-active')
+        document.getElementById('dropdown').classList.add('is-active')
+
+    folioshdr.addEventListener('mouseleave', ()=>{
+        document.getElementById('foliosdropd').classList.remove('is-active')
+        document.getElementById('dropdown').classList.remove('is-active')
+    })
+    })
+
+    dropd.addEventListener('mouseenter', ()=>{
+        dropd.classList.add('is-active')
+        document.querySelector('#dropdown').classList.add('is-active')
+    })
+
+    dropd.addEventListener('mouseleave', ()=>{
+        dropd.classList.remove('is-active')
+        document.querySelector('#dropdown').classList.remove('is-active')
+    })
+
 
     document.getElementById('sybutton').addEventListener('click', function(){
         navigator.clipboard.writeText('sy.dev_0@hotmail.com')
